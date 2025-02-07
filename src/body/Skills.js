@@ -2,25 +2,19 @@ import '../css/skills.css';
 
 function Skills() {
 
-  const languages = [ 'Python', 'PHP', 'Java', 'c++', 'c#', 'JavaScript', 'React', 'SQL', 'Bash' ]
-  const tools = [ 'Git', 'AWS', 'Unity' ]
+  const skills = [
+    'This is a skill',
+    'This is another'
+  ]
 
   return (
     <div class="skills">
       <h1>Skills</h1>
-      <div>
-        <ul>
-        {languages.map( x => (
-          <li><i>{x}</i></li>
-        ))}
-        </ul>
-
-        <ul>
-        {tools.map( x => (
-          <li><i>{x}</i></li>
-        ))}
-        </ul>
-      </div>
+      <ul>
+      {skills.map( x => (
+        <li>{x}</li>
+      ))}
+      </ul>
     </div>
   );
 }

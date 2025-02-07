@@ -1,6 +1,7 @@
 import '../css/page.css';
 import '../css/style.css';
 import Header from './Header';
+import Objective from './Objective';
 import Skills from './Skills';
 import Experience from './Experience';
 import Education from './Education';
@@ -20,7 +21,7 @@ function Resume() {
                   <div className="header-container">
                     <Header />
                   </div>
-                  <Skills />
+                  <Objective />
                   <Experience />
                   <Education />
                 </div>

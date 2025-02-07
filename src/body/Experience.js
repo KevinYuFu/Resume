@@ -2,39 +2,28 @@ import '../css/experience.css';
 
 function Experience() {
   const exp = [
-    { company: 'Amazon', position: 'Backend Engineer', time: 'Sept 2022 – Present', points:
+    { company: 'Workshop Consultant', position: 'Animusic', time: 'Jan 2025 – Present', points:
       [
-        'Software Engineer on advertising web service team with focus on migrating the web service architecture to AWS. (Java, Typescript, AWS)',
+        "Understand my clients' workflows, needs, and requirements.",
+        'Design and facilitate engaging workshops.',
+        'Develop curriculums for seamless progression',
       ]
     },
-    { company: 'Electronic Arts', position: 'Full Stack Engineer', time: 'Feb 2020 – Aug 2022', points:
+    { company: 'Twitch Streamer', position: 'gension impact', time: 'Jan 2021 – Sept 2022', points:
       [
-        'Server Engineer for mobile game prototyping team, building a microservice from ground up.   (PHP, Laravel, AWS: DynamoDB, ECS, Lambda)',
-        'Led a rapid prototyping initiative developing 4 games in 4 weeks. Authored game design docs, strategized daily targets, delegated tasks to artists and coordinated with engineers through UML diagrams.',
+        'Foster a Twitch community with a consistent viewership of 20.',
+        'Manage a Discord server dedicated to my Twitch community.',
       ]
     },
-    { company: 'Oracle', position: 'Backend Engineer', time: 'Jul 2019 – Jan 2020', points:
+    { company: 'Musical Director & Sound Tech', position: 'UWACC', time: 'Jan 2017 - April 2019', points:
       [
-        'Software Engineer on B2B advertising infrastructure team, working on database investigation and optimizations. (SQL, C#)',
-        'Spearheaded automation testing initiative, completing over 120 missing tests and decreasing manual testing time by a week. (C#, Velocity)'
+        'Musical Director for one of Canada’s largest a cappella groups, leading over 50 members with diverse musical backgrounds.',
+        'Direct sibling a cappella groups under tight time constraints to ensure a seamless soundcheck.',
       ]
     },
-    { company: 'Uber Maps', position: 'Backend Engineer', time: 'Jan 2018 – April 2018', points:
+    { company: 'Musical Conductor', position: 'SCYO', time: 'July 2013 - April 2015', points:
       [
-        'Software Engineer on maps team, investigating graph partitioning algorithms, optimizing query speed by 18% and reducing storage by 10%. (Java, Python)'
-      ]
-    },
-    { company: 'eSolutions Group', position: 'Frontend & DevOps Engineer', time: 'Sep 2016 – Dec 2016', points:
-      [
-        'Developer on client solutions team, completing websites for corporations and municipalities.     (C#, .Net, SQL)',
-        'Investigated and implemented automated processes to streamline website creation, reducing creation time from 2 weeks to 2 days. (PowerShell, SQL)'
-      ]
-    },
-    { company: 'UWACC', position: 'Musical Director', time: 'Jan 2017 - April 2019', points:
-      [
-        'Musical Director for one of the largest a cappella groups in Canada, with over 50 members of varied musical backgrounds.',
-        'Sound Engineered concerts across 6 different groups with over 1000 patrons.',
-        'Led executive meetings for termly planning, event planning, and constitutional changes.'
+        'Musical Conductor for a student-run concert band.',
       ]
     },
   ]
