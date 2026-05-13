@@ -2,29 +2,28 @@ import '../css/experience.css';
 
 function Experience() {
   const exp = [
-    { company: 'Workshop Consultant', position: 'Animusic', time: 'Jan 2025 – Present', points:
+    { company: 'JSTDRMN', position: 'Academy Lead', time: 'Oct 2025 - present', points:
       [
-        'Provide targeted workshops to close knowledge gaps for a university band.',
-        'Design and facilitate customized workshops tailored to client needs and goals.',
-        'Develop clear, structured curriculums with logical progression and measurable outcomes.',
+        'Lead the academy division of an artist incubator, designing and delivering result drivens music production courses that help students build release ready tracks and performance skills.',
+        'Taught musical concepts including music theory, arrangement, sound design, and musicality.',
+        'Led DJ Bootcamp students from complete beginners to performing at their first show.',
       ]
     },
-    { company: 'Musical Director & Sound Tech', position: 'UWACC', time: 'Jan 2017 - April 2019', points:
+    { company: 'Mississauga Fine Arts Academy', position: 'Substitute Teacher', time: 'June 2023 - Nov 2025', points:
       [
-        "Artistic Director for Canada’s largest a cappella group, overseeing all musical direction and creative decisions.",
-        "Musical Director leading over 50 members with diverse musical background.",
-        'Designed and led workshops on voice, beatboxing, audio/visual, music theory, and arrangement',
-        'Directed sibling a cappella groups under tight time constraints to ensure a seamless soundcheck.',
+        'Substitute teacher, curated custom lesson plans for students learning instruments including piano, clarinet, and voice.',
       ]
     },
-    { company: 'Music Instructor', position: 'Mississauga Fine Arts Academy', time: 'July 2013 - April 2015', points:
+    { company: 'UWACC', position: 'Musical Director', time: 'Sept 2016 - April 2019', points:
       [
-        'Served as a substitute instructor, teaching multiple instruments including piano, voice, recorder, and clarinet.',
+        'Musical director for Canada’s largest a cappella club, planning and directing weekly rehearsals.',
+        'Front of house sound technician for quarterly concerts.',
+        'Hosted workshops on beatboxing, music theory, and vocal technique.',
       ]
     },
-    { company: 'Musical Conductor', position: 'SCYO', time: 'July 2013 - April 2015', points:
+    { company: 'SCYO', position: 'Conductor', time: 'June 2013 - April 2016', points:
       [
-        'Musical Conductor for a student-run concert band.',
+        'Musical conductor for a student-run concert band.',
       ]
     },
   ]
