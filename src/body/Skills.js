@@ -3,8 +3,8 @@ import '../css/skills.css';
 function Skills() {
 
   const skills = [
-    'This is a skill',
-    'This is another'
+    'RCM Grade 9 Piano',
+    'Oboe', 'Clarinet', 'Vocals', 'Music Production', 'Ableton', 'Sibelius'
   ]
 
   return (

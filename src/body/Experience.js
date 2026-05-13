@@ -4,7 +4,7 @@ function Experience() {
   const exp = [
     { company: 'JSTDRMN', position: 'Academy Lead', time: 'Oct 2025 - present', points:
       [
-        'Lead the academy division of an artist incubator, designing and delivering result drivens music production courses that help students build release ready tracks and performance skills.',
+        'Lead the academy division of an artist incubator, designing and delivering result-drivens music production courses that help students build release-ready tracks and performance skills.',
         'Taught musical concepts including music theory, arrangement, sound design, and musicality.',
         'Led DJ Bootcamp students from complete beginners to performing at their first show.',
       ]

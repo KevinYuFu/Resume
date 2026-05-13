@@ -22,6 +22,7 @@ function Resume() {
                     <Header />
                   </div>
                   <Objective />
+                  <Skills />
                   <Experience />
                   <Education />
                 </div>
