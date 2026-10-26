@@ -18,7 +18,7 @@ function Projects() {
     },
     { name: 'Ultimate Tab Manager', time: 'April 2026 - Present', points:
       [
-        "Design and developed an advanced tab manager for tab hoarders.",
+        "Designed and developed an advanced tab manager for tab hoarders.",
         /*"Vim and Video game inspired UX for snappy response and simple searching.",*/
         /*"Developed along with claude code.",*/
       ]
