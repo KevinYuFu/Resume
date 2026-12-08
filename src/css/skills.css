@@ -21,3 +21,9 @@
 .skill-items {
   color: #303030;
 }
+
+/* Single-line skill list (used by resumes without skill rows) */
+.skills li {
+  display: inline-block;
+  margin-right: 10px;
+}

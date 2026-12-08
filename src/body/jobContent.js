@@ -31,11 +31,21 @@ const jobContent = {
       'Software Engineer on maps team, investigating graph partitioning algorithms, optimizing query speed by 18% and reducing storage by 10%. (Java, Python)',
     ]
   },
+  mfaa: { name: 'Mississauga Fine Arts Academy', position: 'Substitute Teacher', time: 'Jan 2022 – Present', points:
+    [
+      'Substitute teacher for students of all ages, writing custom lesson plans for piano, clarinet, and voice.',
+    ]
+  },
   uwacc: { name: 'UWACC', position: 'Musical Director', time: 'Sep 2016 – Apr 2019', points:
     [
       'Musical Director for one of the largest a cappella groups in Canada, with over 50 members of varied musical backgrounds.',
       'Sound Engineered concerts across 6 different groups with over 1000 patrons.',
       'Led executive meetings for termly planning, event planning, and constitutional changes.',
+    ]
+  },
+  scyo: { name: 'SCYO', position: 'Conductor', time: 'Jun 2013 – Apr 2016', points:
+    [
+      'Musical conductor for a student-run concert band, leading rehearsals to prepare for concerts.',
     ]
   },
 };
