@@ -1,8 +1,13 @@
-import ExperienceList from '../body/ExperienceList';
-import jobs from '../body/jobs';
+import ExperienceBody from '../body/ExperienceBody';
+import jobContent from '../body/jobContent';
 
 function Experience() {
-  return <ExperienceList jobs={[ jobs.parallel, jobs.amazon, jobs.ea ]} />;
+  return (
+    <ExperienceBody
+      title="Experience"
+      entries={[ jobContent.parallel, jobContent.amazon, jobContent.ea ]}
+    />
+  );
 }
 
 export default Experience;
