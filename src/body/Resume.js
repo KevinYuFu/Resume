@@ -2,13 +2,11 @@ import '../css/page.css';
 import '../css/style.css';
 import '../css/bar.css';
 import Header from './Header';
-import Skills from './Skills';
-import Experience from './Experience';
-import Projects from './Projects';
-import Education from './Education';
 import PDFButton from '../pdf/pdfButton';
 
-function Resume() {
+// The frame every resume shares: the page, the paper and the header.
+// Whatever you put inside <Resume>...</Resume> goes under the header.
+function Resume({ children }) {
   return (
     <div class="main">
       <PDFButton/>
@@ -22,12 +20,7 @@ function Resume() {
                   <div className="header-container">
                     <Header />
                   </div>
-                  <Skills />
-                  <Experience />
-                  <div class="accent-bar"></div>
-                  <Projects />
-                  <div class="accent-bar"></div>
-                  <Education />
+                  {children}
                 </div>
               </div>
             </div>
